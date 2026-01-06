@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://kit.fontawesome.com/999358a4c6.js" crossorigin="anonymous"></script>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+         main{
+            width: 100%;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+        aside{
+            width: 350px;
+            height: 100vh;
+            /* background-color: coral; */
+            cursor: pointer;
+        }
+        .asidee{
+            font-size: 25px;
+            line-height: 55px;
+            margin-left: 5px;
+            
+           }
+         .post{
+            width: 18vw;
+            height: 8vh;
+            background-color: black;
+            color: white;
+            border-radius: 30px;
+            font-weight: bold;
+         }
+         .imgg{
+            padding: 10px 0 0 0;
+         }
+         .house:hover{
+            width: 7vw;
+            height: 7vh;
+            border-radius: 30px;
+            background-color: #D3D3D3;
+            transition: 0.2s;
+         }
+         .glass:hover{
+           width: 9vw;
+            height: 7vh;
+            border-radius: 30px;
+            background-color: #D3D3D3;
+            transition: 0.2s;
+         }
+         .bell{
+            position: relative;
+         }
+         .bell:hover{
+             width: 12vw;
+            height: 7vh;
+            border-radius: 30px;
+            background-color: #D3D3D3;
+            transition: 0.2s;
+         }
+         .inbox{
+            position: relative;
+         }
+         .inbox:hover{
+             width: 12vw;
+            height: 7vh;
+            border-radius: 30px;
+            background-color: #D3D3D3;
+            transition: 0.2s;
+         }
+         .power:hover{
+             width: 7vw;
+            height: 7vh;
+            border-radius: 30px;
+            background-color: #D3D3D3;
+            transition: 0.2s;
+         }
+         .mark:hover{
+             width: 12vw;
+            height: 7vh;
+            border-radius: 30px;
+            background-color: #D3D3D3;
+            transition: 0.2s;
+         }
+         .group:hover{
+             width: 12vw;
+            height: 7vh;
+            border-radius: 30px;
+            background-color: #D3D3D3;
+            transition: 0.2s;
+         }
+         .twt:hover{
+             width: 10vw;
+            height: 7vh;
+            border-radius: 30px;
+            background-color: #D3D3D3;
+            transition: 0.2s;
+         }
+         .light:hover{
+             width: 12vw;
+            height: 7vh;
+            border-radius: 30px;
+            background-color: #D3D3D3;
+            transition: 0.2s;
+         }
+         .user:hover{
+             width: 10vw;
+            height: 7vh;
+            border-radius: 30px;
+            background-color: #D3D3D3;
+            transition: 0.2s;
+         }
+         .elli:hover{
+             width: 7vw;
+            height: 7vh;
+            border-radius: 30px;
+            background-color: #D3D3D3;
+            transition: 0.2s;
+         }
+         .name{
+            display: flex;
+            gap: 5px;
+           }
+           .namey{
+            display: flex;
+            justify-content: space-around;
+             margin-top: 30px;
+           }
+           .down{
+            margin-left: 90px;
+           }
+           article{
+            height: 100%;
+            width: 250px;
+            overflow-y: auto;
+            cursor: pointer;
+            width: 40%;
+            height: 100vh;
+            /* background-color: cadetblue; */
+           }
+           article::-webkit-scrollbar{
+            display: none;
+           }
+           .art{
+            display: flex;
+            justify-content: space-around;
+            margin-top: 10px;
+           }
+           .dff{
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-top: 15px;
+            margin-left: 10px;
+           }
+           h2:hover{
+            border-bottom: 4px solid blue;
+             border-radius: 3px;
+            transition: 0.3s;
+           }
+           .icon{
+            word-spacing: 20px;
+           }
+           .postt{
+             width: 4vw;
+            height: 5vh;
+            border-radius: 30px;
+            background-color: black;
+            color: white;
+            font-weight: bold;
+           }
+           .iconn{
+            display: flex;
+            justify-content: space-around;
+            margin-top: 30px;
+           }
+           .icon i{
+            font-size: 30px;
+            color: #1d9bf0;
+           }
+           .post2{
+            display: flex;
+            justify-content: space-between;
+            margin-top: 25px;  
+           }
+           .dann{
+            display: flex;
+            align-items: center;
+           }
+           .cll i{
+            font-size: 25px;
+           }
+           .ppp{
+            font-weight: bold;
+            text-align: center;
+           }
+           .igg{
+            border: 0.3px solid  #D3D3D3;
+            border-radius: 10px;
+            margin-top: 20px;
+            display: flex;
+            justify-content: center;
+           }
+           .imgg{
+            
+            width: 450px;
+            border-radius: 10px;
+         }
+         .aside2{
+            /* background-color: red; */
+         }
+         .inbox1{
+        align-items: center;
+         width: 350px;
+        height: 5vh;
+        border: 0.2px solid rgb(83, 81, 81);
+       border-radius: 30px;
+       cursor: pointer; 
+        margin-top: 30px;
+       margin: auto;
+         }
+         input{
+             font-size: 20px;
+          border: none;
+          outline: none;
+          padding: 6px 6px 6px 6px;
+         }
+         .inbox1 i{
+           margin-left: 10px;
+         }
+         .h22{
+            font-family: sans-serif;
+            margin-top: 25px;
+            font-size: 25px;
+            font-weight: 600;
+            margin-left: 10px;
+         }
+         .sub{
+            margin-top: 10px;
+             margin-left: 10px;
+         }
+         .subs{
+            width: 100px;
+            height: 3vh;
+            border: none;
+            font-weight: bolder;
+            border-radius: 20px;
+            background-color: #1d9bf0;
+            color: white;
+             margin-top: 10px;
+            margin-left: 10px;
+         }
+         .today{
+            margin-top: 15px;
+            display: flex;
+            justify-content: space-between;
+         }
+         .bord{
+            border: 0.2px solid #D3D3D3;
+            margin-top: 20px;
+            padding: 0 0 10px 0;
+            border-radius: 10px;
+         }
+         .tod{
+             border: 0.2px solid #D3D3D3;
+            margin-top: 20px;
+            padding: 20px;
+            border-radius: 10px;
+         }
+         .gapp{
+         margin-top: 20px;
+         }
+         .haal{
+             margin-top: 20px;
+         }
+         .szc{
+             margin-top: 20px;
+         }
+         p{
+             margin-top: 5px;
+         }
+         .nett{
+             border: 0.2px solid #D3D3D3;
+            margin-top: 20px;
+            padding: 20px;
+            border-radius: 10px;
+         }
+       .happ{
+         display: flex;
+         gap: 5px;
+         margin-top: 15px;
+       }
+       .trend{
+        display: flex;
+        justify-content: space-between;
+       }
+       .spann{
+          height: 20px;
+        width: 20px;
+        font-family: sans-serif;
+        /* padding: 2px; */
+        border-radius: 50%;
+        text-align: center;
+        background-color: red;
+        color: white;
+        position: absolute;
+        left: 15px;
+        top: 10px;
+        font-size: 10px;
+        display: flex;justify-content: center;
+        align-items: center;
+       }
+       .span2{
+          height: 20px;
+        width: 20px;
+        font-family: sans-serif;
+        /* padding: 2px; */
+        border-radius: 50%;
+        text-align: center;
+        background-color: red;
+        color: white;
+        position: absolute;
+        left: 15px;
+        top: 10px;
+        font-size: 10px;
+        display: flex;justify-content: center;
+        align-items: center;
+       }
+           /* .divv{
+            width: 25vw;
+            height: 70vh;
+            border-radius: 10px;
+            margin: auto;
+            border: 0.5px solid;
+            text-align: start;
+           }
+           .iced{
+            display: flex;
+            justify-content: center;
+             align-items: center;   
+           } */
+
+           /* MEDIA QUERIES */
+
+           /* Tablets and Small Laptops (768px - 1024px) */
+           @media screen and (max-width: 1024px) {
+               main {
+                   gap: 10px;
+               }
+               
+               aside {
+                   width: 250px;
+               }
+               
+               .asidee {
+                   font-size: 20px;
+                   line-height: 45px;
+               }
+               
+               .post {
+                   width: 25vw;
+                   font-size: 14px;
+               }
+               
+               .aside2 {
+                   width: 300px;
+               }
+               
+               .inbox1 {
+                   width: 280px;
+               }
+               
+               article {
+                   width: 45%;
+               }
+               
+               .imgg {
+                   width: 100%;
+                   max-width: 350px;
+               }
+               
+               .postt {
+                   width: 60px;
+                   height: 40px;
+                   font-size: 12px;
+               }
+               
+               .down {
+                   margin-left: 50px;
+               }
+           }
+
+           /* Small Tablets (600px - 768px) */
+           @media screen and (max-width: 768px) {
+               main {
+                   flex-direction: column;
+                   height: auto;
+                   gap: 0;
+               }
+               
+               aside {
+                   width: 100%;
+                   height: auto;
+                   border-bottom: 1px solid #D3D3D3;
+                   padding: 10px;
+               }
+               
+               .asidee {
+                   display: flex;
+                   flex-wrap: wrap;
+                   justify-content: space-around;
+                   font-size: 18px;
+                   line-height: 40px;
+               }
+               
+               .asidee > div {
+                   flex: 0 0 45%;
+                   margin: 5px;
+               }
+               
+               .post {
+                   width: 90%;
+                   margin: 10px auto;
+                   display: block;
+               }
+               
+               .namey {
+                   margin-top: 15px;
+                   padding: 10px;
+               }
+               
+               .down {
+                   margin-left: 10px;
+                   padding-left: 10px;
+               }
+               
+               article {
+                   width: 100%;
+                   height: auto;
+                   padding: 10px;
+               }
+               
+               .aside2 {
+                   width: 100%;
+                   padding: 10px;
+               }
+               
+               .inbox1 {
+                   width: 90%;
+                   margin: 20px auto;
+               }
+               
+               .bord, .tod, .nett {
+                   margin: 10px;
+               }
+               
+               .imgg {
+                   width: 100%;
+                   max-width: 100%;
+               }
+               
+               .house:hover, .glass:hover, .bell:hover, .inbox:hover, 
+               .power:hover, .mark:hover, .group:hover, .twt:hover, 
+               .light:hover, .user:hover, .elli:hover {
+                   width: auto;
+                   height: auto;
+                   padding: 10px;
+               }
+               
+               .postt {
+                   width: 80px;
+                   height: 35px;
+               }
+               
+               .icon i {
+                   font-size: 24px;
+               }
+           }
+
+           /* Mobile Devices (320px - 600px) */
+           @media screen and (max-width: 600px) {
+               main {
+                   padding: 0;
+               }
+               
+               aside {
+                   padding: 5px;
+               }
+               
+               .asidee {
+                   font-size: 16px;
+                   line-height: 35px;
+               }
+               
+               .asidee > div {
+                   flex: 0 0 100%;
+                   text-align: left;
+                   padding-left: 15px;
+               }
+               
+               .imgg {
+                   padding: 5px 0;
+               }
+               
+               .post {
+                   width: 95%;
+                   height: 45px;
+                   font-size: 16px;
+               }
+               
+               .namey {
+                   flex-direction: row;
+                   justify-content: space-between;
+                   padding: 5px 10px;
+                   margin-top: 10px;
+               }
+               
+               .name {
+                   gap: 8px;
+               }
+               
+               .down {
+                   margin-left: 5px;
+                   padding-left: 5px;
+                   font-size: 14px;
+               }
+               
+               article {
+                   padding: 5px;
+               }
+               
+               .art {
+                   justify-content: space-evenly;
+                   margin-top: 5px;
+               }
+               
+               .art h2 {
+                   font-size: 18px;
+               }
+               
+               .dff {
+                   margin-left: 5px;
+                   gap: 8px;
+               }
+               
+               .iconn {
+                   flex-direction: column;
+                   gap: 10px;
+                   margin-top: 15px;
+               }
+               
+               .icon {
+                   word-spacing: 15px;
+                   text-align: center;
+               }
+               
+               .icon i {
+                   font-size: 20px;
+               }
+               
+               .postt {
+                   width: 100%;
+                   max-width: 120px;
+                   height: 40px;
+                   margin: 0 auto;
+               }
+               
+               .post2 {
+                   flex-direction: column;
+                   gap: 10px;
+               }
+               
+               .dann {
+                   flex-wrap: wrap;
+                   font-size: 14px;
+               }
+               
+               .cll {
+                   text-align: right;
+               }
+               
+               .cll i {
+                   font-size: 20px;
+               }
+               
+               .ppp {
+                   font-size: 14px;
+                   padding: 10px;
+               }
+               
+               .igg {
+                   margin-top: 10px;
+               }
+               
+               .aside2 {
+                   padding: 5px;
+               }
+               
+               .inbox1 {
+                   width: 95%;
+                   margin: 15px auto;
+               }
+               
+               input {
+                   font-size: 16px;
+                   width: 70%;
+               }
+               
+               .h22 {
+                   font-size: 20px;
+                   margin-top: 15px;
+               }
+               
+               .sub {
+                   font-size: 14px;
+                   margin: 5px 10px;
+               }
+               
+               .subs {
+                   width: 90px;
+                   height: 35px;
+                   font-size: 14px;
+               }
+               
+               .bord, .tod, .nett {
+                   margin: 10px 5px;
+                   padding: 15px;
+               }
+               
+               .today {
+                   margin-top: 10px;
+               }
+               
+               .gapp, .haal, .szc {
+                   margin-top: 15px;
+                   font-size: 14px;
+               }
+               
+               .happ {
+                   flex-direction: column;
+                   gap: 10px;
+               }
+               
+               .happ img {
+                   width: 100%;
+                   height: auto;
+               }
+               
+               .spann, .span2 {
+                   height: 18px;
+                   width: 18px;
+                   font-size: 9px;
+                   left: 12px;
+                   top: 8px;
+               }
+           }
+
+           /* Extra Small Mobile Devices (max-width: 400px) */
+           @media screen and (max-width: 400px) {
+               .asidee {
+                   font-size: 14px;
+                   line-height: 30px;
+               }
+               
+               .post {
+                   height: 40px;
+                   font-size: 14px;
+               }
+               
+               .namey {
+                   font-size: 12px;
+               }
+               
+               .down {
+                   font-size: 12px;
+               }
+               
+               .art h2 {
+                   font-size: 16px;
+               }
+               
+               .icon {
+                   word-spacing: 10px;
+               }
+               
+               .icon i {
+                   font-size: 18px;
+               }
+               
+               .postt {
+                   max-width: 100px;
+                   height: 35px;
+                   font-size: 12px;
+               }
+               
+               .dann {
+                   font-size: 12px;
+               }
+               
+               .ppp {
+                   font-size: 13px;
+               }
+               
+               .h22 {
+                   font-size: 18px;
+               }
+               
+               .sub {
+                   font-size: 13px;
+               }
+               
+               .subs {
+                   width: 85px;
+                   height: 32px;
+                   font-size: 13px;
+               }
+               
+               input {
+                   font-size: 14px;
+               }
+           }
+    </style>
+</head>
+<body>
+    <header></header>
+    <nav></nav>
+<main>
+    <aside>
+      <div class="asidee">
+        <div class="imgg"><img src="twitter image2.jpg" width="50px"></div>
+         <div class="house"> <i class="fa-solid fa-house"></i> Home</div>
+        <div class="glass"> <i class="fa-solid fa-magnifying-glass"></i> Explore</div>
+        <div class="bell"> <i class="fa-solid fa-bell"><span class="spann">4</span></i> Notifications</div>
+        <div class="inbox"> <i class="fa-solid fa-inbox"><span class="span2">10</span></i> Messages</div>
+        <div class="power">  <i class="fa-brands fa-superpowers"></i> Grok</div>
+        <div class="mark"> <i class="fa-solid fa-bookmark"></i> Bookmarks</div>
+        <div class="group"> <i class="fa-solid fa-user-group"></i> Communities</div>
+        <div class="twt"> <i class= "fa-brands fa-x-twitter"></i> Premium</div>
+        <div class="light"> <i class="fa-solid fa-bolt-lightning"></i>Verified orgs</div>
+        <div class="user"> <i class="fa-solid fa-user"></i> Profile</div>
+        <div class="elli"> <i class="fa-solid fa-ellipsis"></i> More</div>
+       <button class="post">Post</button>
+       </div>
+       <div class="namey">
+        <div class="name">
+            <img src="asset3/image.JPG" alt="" width="40px" style="border-radius: 50px;">
+           <div><b>0x3Cc.....309</b></div>
+        </div>
+        <div><i class="fa-solid fa-ellipsis"></i></div>
+       </div>
+       <div class="down">@0x3Cc309</div>
+    </aside>
+     <article>
+        <div class="art">
+       <h2>For you</h2>
+       <h2>Following</h2>
+     </div>
+     <div class="dff">
+        <img src="asset3/image.JPG" alt="" width="40px" style="border-radius: 50px;"> <p>What's happening?</p>
+     </div>
+     <div class="iconn">
+        <div class="icon">
+         <i class="fa-solid fa-image"></i>
+         <i class="fa-solid fa-file"></i>
+          <i class="fa-brands fa-superpowers"></i>
+          <i class="fa-solid fa-face-smile"></i>
+          <i class="fa-solid fa-bars"></i>
+          <i class="fa-solid fa-camera"></i>
+          <i class="fa-solid fa-location-dot"></i>
+        </div>
+         <button class="postt">Post</button>
+     </div>
+      <div class="post2">
+         <div class="dann">
+        <img src="asset3/bakker-120.jpg" alt="" width="40px" style="border-radius: 50px; padding-right: 5px;"><p><b>Daniel Of Ibadan🌴</b></p><i class="fa-solid fa-circle-check"></i> @OluwaDanielmii.20h </div>
+        <div class="cll">
+            <i class="fa-brands fa-superpowers"></i>
+            <i class="fa-solid fa-ellipsis"></i>
+        </div>
+         </div>
+         <p class="ppp">I'm not Bayo,but i'll always be Ba-yo-side. You're Youtube but i want you-tu-be-mine 🥱</p>
+         <!-- <div class="divv">
+            <div class="iced"><img src="asset3/quote.svg" width="40px" style="border-radius: 50px; padding-right: 8px;"><p><b>iced Lemonade🍸🍍 Durolim's YT on Youtube</b></p><p>@durolimm.23h</p></div>
+            <div class="amm">Like the hot Yoruba babe that i am!😍 x.com/instruvoice_/s....</div>
+            <img src="https://pbs.twimg.com/media/G1JT7ffWsAA6RLe?format=jpg&name=large" alt="" width="300px" height="400px" style="margin-top: 15px;">
+        </div> -->
+        <div class="igg"><img class="imgg" src="asset3/icced.jpg" alt=""></div>
+     </article>
+     <aside class="aside2">
+       <div class="inbox1">
+        <i class="fa-solid fa-magnifying-glass"></i><input type="search" name="" id="" placeholder="search">
+       </div>
+       <div class="bord">
+         <div class="h22">Subcribe to Premium</div>
+       <p class="sub">Subscribe to unlock new features and if eligible, receive a share of revenue.</p>
+        <button class="subs">Subcribe</button>
+       </div>
+          <div class="tod">
+             <div class="today">
+            <div><b>Today's News</b></div>
+            <div><i class="fa-solid fa-x"></i></div>
+            </div>
+                <div class="gapp"><b>Rashford's Brace Secures Barcelona's 2-1 Champions League Win Over Newcastle</b></div>
+                 <p>19 hours ago. Sports.205.5k posts</p>
+                 <div class="haal"><b>Haaland Hits 50th UCL Goal as Man City Tops Napoli 2-0</b></div>
+                 <p>21 hours ago.sports.57.4k posts</p>
+                 <div class="szc"><b>Szczesny Embraces Backup Role, Mentors Barcelona's joan Garcia</b></div>
+                 <p>15 hours ago.sports.8232 posts</p>
+                 </div>
+                <div class="nett">
+                    <h2>What's happening</h2>
+                  <div class="happ"> <img src="asset3/AAAABRhpHnfh6ia4QcotnBIjOTFL15LZcxTPjXf5VFU_E_ayrXSswVPM_vAfqrmSoUqf-gC_bRjsC6918GtEasl95dPq6PmppVAHtndE5xrFBIzsX0JVN6c9w-0AVT1lkdh3b6Xa.webp" alt="" width="80px" height="80vh" style="border-radius: 10px;"> <p><b>The Neflix Show</b></p></div>
+                    <div class="trend">
+                    <p>Trending in Nigeria</p>
+                      <i class="fa-solid fa-ellipsis"></i>
+                    </div>
+                    <h4>Ogun State</h4>
+                     <p>3,353 posts</p>
+                </div>
+     </aside>
+</main>
+<footer></footer>
+</body>
+</html>

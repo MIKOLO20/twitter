@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://kit.fontawesome.com/999358a4c6.js" crossorigin="anonymous"></script>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+        }
+      .display{
+        display: flex;
+        justify-content: center;
+        gap: 20%;
+        margin-top: 5%;
+      }
+      img{
+        width: 600px;
+        margin-top: 100px;
+      }
+     .input-box{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+       width: 400px;
+       height: 5vh;
+        border: 0.2px solid rgb(83, 81, 81);
+      box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.2);
+       border-radius: 30px;
+       cursor: pointer;
+       margin-top: 20px;
+     }
+     .input-box input{
+        font-size: 20px;
+        border: none;
+        outline: none;
+       padding: 6px 6px 6px 6px;
+     }
+    .input-box i{
+        font-size: 25px;
+    }
+     .inbox-box1{
+         display: flex;
+        justify-content: center;
+        align-items: center;
+         width: 400px;
+        height: 5vh;
+        border: 0.2px solid rgb(83, 81, 81);
+      box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.2);
+       border-radius: 30px;
+       cursor: pointer;
+       margin-top: 20px;
+     }
+     .inbox-box1 i{
+        font-size: 25px;
+     }
+     .inn{
+        font-size: 20px;
+        border: none;
+        outline: none;
+       padding: 6px 6px 6px 6px;
+     }
+     ::placeholder{
+        font-weight: bolder;
+     }
+     .create{
+         display: flex;
+        justify-content: center;
+        align-items: center;
+          width: 400px;
+        height: 5vh;
+        font-weight: bolder;
+        background-color: black;
+        color: white;
+         border: 0.2px solid rgb(83, 81, 81);
+        box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.2);
+       border-radius: 30px;
+       cursor: pointer;
+       margin-top: 20px;
+     }.create input{
+        border: none;
+     }
+     .ppp{
+        margin-top: 20px;
+    
+     }
+     .acct{
+        margin-top: 40px;
+     }
+     .sign{
+         display: flex;
+        justify-content: center;
+        align-items: center;
+         width: 400px;
+        height: 5vh;
+        font-weight: 900;
+        color: black;
+         border: 0.2px solid rgb(83, 81, 81);
+        box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.2);
+       border-radius: 30px;
+       cursor: pointer;
+       margin-top: 25px;
+       font-weight: 100;
+     }
+     .sign input{
+        border: none;
+        outline: none;
+        margin-left: 100px;
+     }
+    .grok{
+       display: flex;
+        justify-content: center;
+        align-items: center;
+         width: 400px;
+        height: 5vh;
+        font-weight: 900;
+        color: black;
+         border: 0.2px solid rgb(83, 81, 81);
+        box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.2);
+       border-radius: 30px;
+       cursor: pointer; 
+       margin-top: 20px; 
+    }
+    .grok input{
+         border: none;
+        outline: none;
+    }
+    .grok i{
+        margin-left: 100px;
+    }
+    a{
+        text-decoration: none;
+        color: blue;
+    }
+    h1{
+        font-size: 50px;
+        font-family: sans-serif;
+    }
+    .h33{
+        margin-top: 50px;
+        font-weight: 900;
+    }
+    h3{
+        cursor: pointer;
+    }
+   .line{
+    border: 0.5px solid;
+    width: 30%;
+    height: 0;
+    margin-top: 30px;
+    /* margin-left: 20px; */
+   }
+   .liner{
+    display: flex;
+    justify-content: center;
+    /* gap: 5px; */
+   }
+   .pp{
+  font-size: 25px;
+  margin-top: 15px;
+   }
+   .about{
+    display: flex;
+    justify-content: center;
+    font-size: small;
+    margin-top: 100px;
+   }
+   a{
+    color: black;
+   }
+
+   /* MEDIA QUERIES */
+
+   /* Large Tablets and Small Laptops (768px - 1024px) */
+   @media screen and (max-width: 1024px) {
+       .display {
+           gap: 10%;
+           margin-top: 3%;
+       }
+
+       img {
+           width: 450px;
+           margin-top: 80px;
+       }
+
+       .input-box, .inbox-box1, .create, .sign, .grok {
+           width: 350px;
+       }
+
+       h1 {
+           font-size: 45px;
+       }
+
+       .h33 {
+           margin-top: 40px;
+       }
+
+       .ppp {
+           margin-top: 18px;
+           font-size: 14px;
+       }
+
+       .acct {
+           margin-top: 35px;
+       }
+
+       .about {
+           margin-top: 80px;
+           padding: 0 20px;
+       }
+   }
+
+   /* Tablets (600px - 768px) */
+   @media screen and (max-width: 768px) {
+       .display {
+           flex-direction: column;
+           align-items: center;
+           gap: 5%;
+           margin-top: 2%;
+       }
+
+       img {
+           width: 350px;
+           margin-top: 40px;
+       }
+
+       .form {
+           width: 100%;
+           display: flex;
+           flex-direction: column;
+           align-items: center;
+           padding: 0 20px;
+       }
+
+       .input-box, .inbox-box1, .create, .sign, .grok {
+           width: 90%;
+           max-width: 400px;
+           height: 50px;
+       }
+
+       .input-box input, .inn {
+           font-size: 18px;
+       }
+
+       .input-box i, .inbox-box1 i {
+           font-size: 22px;
+       }
+
+       h1 {
+           font-size: 40px;
+           text-align: center;
+       }
+
+       .h33 {
+           margin-top: 35px;
+           text-align: center;
+       }
+
+       h3 {
+           text-align: center;
+       }
+
+       .line {
+           width: 25%;
+       }
+
+       .pp {
+           font-size: 22px;
+           margin-top: 12px;
+           padding: 0 10px;
+       }
+
+       .ppp {
+           margin-top: 15px;
+           font-size: 13px;
+           text-align: center;
+           padding: 0 10px;
+       }
+
+       .acct {
+           margin-top: 30px;
+           width: 100%;
+           display: flex;
+           flex-direction: column;
+           align-items: center;
+       }
+
+       .sign input {
+           margin-left: 0;
+       }
+
+       .grok i {
+           margin-left: 50px;
+       }
+
+       .about {
+           margin-top: 60px;
+           padding: 0 15px;
+           flex-wrap: wrap;
+           text-align: center;
+       }
+   }
+
+   /* Mobile Devices (400px - 600px) */
+   @media screen and (max-width: 600px) {
+       .display {
+           margin-top: 1%;
+           padding: 10px;
+       }
+
+       img {
+           width: 280px;
+           margin-top: 30px;
+       }
+
+       .form {
+           padding: 0 15px;
+       }
+
+       .input-box, .inbox-box1, .create, .sign, .grok {
+           width: 95%;
+           max-width: 350px;
+           height: 48px;
+       }
+
+       .input-box input, .inn {
+           font-size: 16px;
+           padding: 5px;
+       }
+
+       .input-box i, .inbox-box1 i {
+           font-size: 20px;
+       }
+
+       h1 {
+           font-size: 35px;
+       }
+
+       .h33 {
+           margin-top: 30px;
+           font-size: 22px;
+       }
+
+       h3 {
+           font-size: 18px;
+       }
+
+       .line {
+           width: 20%;
+           margin-top: 25px;
+       }
+
+       .pp {
+           font-size: 20px;
+           margin-top: 10px;
+       }
+
+       .ppp {
+           margin-top: 12px;
+           font-size: 12px;
+       }
+
+       .acct {
+           margin-top: 25px;
+       }
+
+       .sign {
+           margin-top: 20px;
+       }
+
+       .grok i {
+           margin-left: 30px;
+       }
+
+       .about {
+           margin-top: 50px;
+           padding: 0 10px;
+           font-size: 11px;
+           line-height: 1.6;
+       }
+   }
+
+   /* Small Mobile Devices (320px - 400px) */
+   @media screen and (max-width: 400px) {
+       .display {
+           padding: 5px;
+       }
+
+       img {
+           width: 220px;
+           margin-top: 20px;
+       }
+
+       .form {
+           padding: 0 10px;
+       }
+
+       .input-box, .inbox-box1, .create, .sign, .grok {
+           width: 98%;
+           max-width: 320px;
+           height: 45px;
+       }
+
+       .input-box input, .inn {
+           font-size: 14px;
+           padding: 4px;
+       }
+
+       .input-box i, .inbox-box1 i {
+           font-size: 18px;
+       }
+
+       h1 {
+           font-size: 28px;
+       }
+
+       .h33 {
+           margin-top: 25px;
+           font-size: 20px;
+       }
+
+       h3 {
+           font-size: 16px;
+       }
+
+       .line {
+           width: 18%;
+           margin-top: 20px;
+       }
+
+       .pp {
+           font-size: 18px;
+           margin-top: 8px;
+       }
+
+       .ppp {
+           margin-top: 10px;
+           font-size: 11px;
+           line-height: 1.5;
+       }
+
+       .acct {
+           margin-top: 20px;
+       }
+
+       .sign {
+           margin-top: 18px;
+       }
+
+       .grok {
+           margin-top: 18px;
+       }
+
+       .grok i {
+           margin-left: 20px;
+       }
+
+       .about {
+           margin-top: 40px;
+           padding: 0 8px;
+           font-size: 10px;
+           line-height: 1.8;
+       }
+   }
+
+   /* Extra Small Mobile Devices (max-width: 320px) */
+   @media screen and (max-width: 320px) {
+       img {
+           width: 180px;
+           margin-top: 15px;
+       }
+
+       .input-box, .inbox-box1, .create, .sign, .grok {
+           width: 100%;
+           max-width: 280px;
+           height: 42px;
+       }
+
+       .input-box input, .inn {
+           font-size: 13px;
+       }
+
+       .input-box i, .inbox-box1 i {
+           font-size: 16px;
+       }
+
+       h1 {
+           font-size: 24px;
+       }
+
+       .h33 {
+           margin-top: 20px;
+           font-size: 18px;
+       }
+
+       h3 {
+           font-size: 14px;
+       }
+
+       .line {
+           width: 15%;
+       }
+
+       .pp {
+           font-size: 16px;
+       }
+
+       .ppp {
+           font-size: 10px;
+       }
+
+       .grok i {
+           margin-left: 15px;
+       }
+
+       .about {
+           margin-top: 30px;
+           font-size: 9px;
+       }
+   }
+    </style>
+</head>
+<body>
+    <main class="display">
+        <div><img src="twitter image2.jpg" alt=""></div>
+            <div class="form">
+                <h1>Happening now</h1>
+                <h3 class="h33">join today.</h3>
+               <div class="input-box">
+                        <i class="fa-brands fa-google"></i>
+                        <input type="email" name="" id="" placeholder="Sign up with Google">
+                    </div>
+                    <div class="inbox-box1">
+                       <i class="fa-brands fa-apple"></i>
+                       <input class="inn" type="email" name="" id="" placeholder="Sign up with Apple">
+                    </div>
+                   <div class="liner">
+                    <div class="line"></div><p class="pp">OR</p><div class="line"></div>
+                   </div>
+                    <div class="create"><input type="submit" value="">Create account</div>
+                    <p class="ppp">By signing up, you agree to the <a href="">Terms of Service</a> and <a href="">Privacy <br> Policy</a>, including <a href="">Cookie Use.</a></p>
+                 <div class="acct">
+                    <h3>Already have an account?</h3>
+                   <div class="sign"> <a href="hometwt.html">Sign in</a></div> 
+                   <div class="grok">
+                      <i class="fa-brands fa-superpowers"></i>
+                      <input type="email" name="" id="" placeholder="Get Grok">
+                   </div>
+                 </div>
+            </div>
+            </main>
+             <div class="about">
+                  About
+ |
+Download the X app
+ |
+Grok
+ |
+Help Center
+ |
+Terms of Service
+ |
+Privacy Policy
+ |
+Cookie Policy
+ |
+Accessibility
+ |
+Ads info
+ |
+Blog
+ |
+Careers
+ |
+Brand Resources
+ |
+Advertising
+ |
+Marketing
+ |
+X for Business
+ |
+Developers
+ |
+Directory
+ |
+Settings
+ |
+© 2025 X Corp.
+            </div>
+
+</body>
+</html>
